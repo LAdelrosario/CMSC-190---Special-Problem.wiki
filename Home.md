@@ -6,9 +6,10 @@ These tourist spots are the ones that are famous in province of Rizal. Each tour
 
 Here is  a more detailed view of the [Final tourist spots](https://docs.google.com/document/d/1bVyNNXLU6zE_hegj3BpbGW6GQwlwl9SpAaQSm5xk4wA/edit?usp=sharing)
 
-*****Install Dependecies
-TextBlob
+* Install Dependecies
+
+1. TextBlob
 
 
-Tweepy
+1. Tweepy
 
